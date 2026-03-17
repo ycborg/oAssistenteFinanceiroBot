@@ -14,13 +14,13 @@
   <img width="800" src="https://github.com/user-attachments/assets/843b2db1-f42b-499a-9cf9-7418d55cb3bb" alt="Interação Telegram">
 </p>
 
-* **Relatórios Customizados:** O sistema gera relatórios detalhados por categoria sob demanda. Você pode solicitar o período que desejar (ex: "quanto gastei com lazer nesta semana?") e receber o resumo instantaneamente via chat.
+* **Relatórios Customizados:** O sistema gera relatórios detalhados por categoria sob demanda. Você pode solicitar o período que desejar (ex: "quanto gastei essa semana?") e receber o resumo instantaneamente via chat.
 
 <p align="center">
   <img width="600" src="https://github.com/user-attachments/assets/27640248-73ec-459e-bf04-b1aa7894cc52" alt="Relatório de Gastos">
 </p>
 
-* **Gestão de Assinaturas (SaaS):** Sistema autônomo de verificação de status (Ativo, Pendente, Inativo) com avisos de suspensão automáticos.
+* **Modelo de Negócio (SaaS Integrado):** O bot possui um sistema autônomo para gerenciamento da própria assinatura. Ele monitora o ciclo de vida do usuário (Ativo, Pendente, Inativo) e dispara avisos de suspensão de acesso automaticamente caso a renovação do serviço não seja detectada.
 * **Infraestrutura n8n:** Utiliza **n8n Data Tables** para alta performance no gerenciamento de credenciais e estados dos usuários.
 
 ---
