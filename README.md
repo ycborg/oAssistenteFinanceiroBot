@@ -1,69 +1,54 @@
 # oAssistenteFinanceiroBot 🤖💰
 
-<p align="center">
-  <img width="1308" src="https://github.com/user-attachments/assets/629ef198-51d5-47eb-9192-f28deb84b076" alt="Banner n8n Workflow">
-</p>
-
-### 🚀 Sobre o Projeto
-**oAssistenteFinanceiroBot** é um ecossistema inteligente de gestão financeira pessoal e de clientes, operando inteiramente via Telegram. Diferente de planilhas estáticas, ele utiliza IA para entender a linguagem natural e gerenciar transações.
-
-### 🌟 Diferenciais do Produto
-* **Inteligência Artificial Nativa:** Equipado com o modelo **Llama-3.3-70b-versatile**, o bot interpreta frases comuns (ex: "gastei 40 reais com sushi hoje") e as converte em dados estruturados automaticamente.
+> **Projeto encerrado.** O bot está desativado, não está à venda e não recebe atualizações. Este repositório fica como registro histórico.
+> A ideia continuou e virou o **[Fin](https://github.com/ycborg/fin)**, um app de finanças com assistente de IA que eu uso hoje, com código aberto.
 
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/843b2db1-f42b-499a-9cf9-7418d55cb3bb" alt="Interação Telegram">
+  <img width="1308" src="https://github.com/user-attachments/assets/629ef198-51d5-47eb-9192-f28deb84b076" alt="Banner do fluxo no n8n">
 </p>
 
-* **Relatórios Customizados:** O sistema gera relatórios detalhados por categoria sob demanda. Você pode solicitar o período que desejar (ex: "quanto gastei essa semana?") e receber o resumo instantaneamente via chat.
+## O que era
+
+Um bot de Telegram para anotar gastos conversando. Você mandava *"gastei 40 reais com sushi hoje"*, a IA entendia e o bot registrava o lançamento numa base do Notion, que servia de painel.
+
+Foi um teste: queria ver até onde dava para ir com n8n e um modelo de linguagem. Cheguei a pensar em transformá-lo num produto por assinatura, mas ficou só no experimento.
 
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/27640248-73ec-459e-bf04-b1aa7894cc52" alt="Relatório de Gastos">
+  <img width="800" src="https://github.com/user-attachments/assets/843b2db1-f42b-499a-9cf9-7418d55cb3bb" alt="Conversa com o bot no Telegram">
 </p>
 
-* **Modelo de Negócio (SaaS Integrado):** O bot possui um sistema autônomo para gerenciamento da própria assinatura. Ele monitora o ciclo de vida do usuário (Ativo, Pendente, Inativo) e dispara avisos de suspensão de acesso automaticamente caso a renovação do serviço não seja detectada.
-* **Infraestrutura n8n:** Utiliza **n8n Data Tables** para alta performance no gerenciamento de credenciais e estados dos usuários.
+## O que ele fazia
 
----
+- **Lançamentos em linguagem natural**, interpretados pelo **Llama 3.3 70B Versatile** (via Groq).
+- **Relatórios por período e categoria** pedidos no chat, como *"quanto gastei essa semana?"*.
+- **Painel no Notion** com tabela geral, calendário mensal, gastos por categoria e gráficos.
+- **Controle de assinatura** dos usuários (ativo, pendente, inativo), pensado para a versão comercial que não chegou a existir.
 
-### 📊 Visualização de Dados (Notion Dashboard)
-O bot alimenta um dashboard robusto no Notion com múltiplas camadas de visualização:
-
-* **Tabela Geral:** Histórico completo e detalhado de todas as transações.
 <p align="center">
-  <img width="600" src="https://github.com/user-attachments/assets/f6b001b8-d690-457a-b58b-016e8f932b96" alt="Tabela Geral Notion">
+  <img width="600" src="https://github.com/user-attachments/assets/27640248-73ec-459e-bf04-b1aa7894cc52" alt="Relatório de gastos no Telegram">
 </p>
 
-* **Calendário Mensal:** Visualização temporal de gastos e vencimentos.
 <p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/a8286ee0-f6c3-455a-9ef3-50154cce3cfb" alt="Calendário Notion">
+  <img width="800" src="https://github.com/user-attachments/assets/41478e34-b030-4ae9-b2b1-c6114127d810" alt="Gastos por categoria no Notion">
 </p>
 
-* **Gastos por Categoria:** Agrupamento inteligente para identificar consumo.
-<p align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/41478e34-b030-4ae9-b2b1-c6114127d810" alt="Gastos por Categoria">
-</p>
+## Como era feito
 
-* **Gráficos Dinâmicos:** Acompanhamento visual de metas e limites.
-<p align="center">
-  <img width="300" src="https://github.com/user-attachments/assets/ee552f12-ca47-45a9-b310-c1c165e2732e" alt="Gráficos Notion">
-</p>
+- **Orquestração:** n8n
+- **Interface:** Telegram Bot API
+- **IA:** Llama 3.3 70B Versatile, via Groq (o modelo foi descontinuado pelo Groq em 2026)
+- **Estado dos usuários:** n8n Data Tables
+- **Lançamentos e painel:** Notion API
 
----
+O código dos fluxos nunca foi publicado e não será.
 
-### 🛠️ Arquitetura Técnica
-* **Orquestração:** n8n (Back-end)
-* **Interface:** Telegram Bot API
-* **Processamento de Linguagem:** Llama 3.3 (via Groq/Cloud)
-* **Banco de Dados Local:** n8n Data Table
-* **Registro de Transações:** Notion API
+## O que veio depois
 
-### 📚 Materiais de Apoio
-* **[Template do Notion](https://oassistentefinaceirobot.notion.site/2b8d1c1d90b5818e96acc46688532dd3?v=2b8d1c1d90b581eb9568000cd716a440):** Estrutura completa.
-* **[Guia de Configuração 1.0](https://drive.google.com/file/d/1F9Si2xVUWCPCoxqYulp4c5MJgU3BFOTn/view?usp=sharing):** Tutorial passo a passo (PDF).
-* **[Demonstração no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7402442212665524225/):** Post detalhado sobre a visão do projeto.
+O bot me ensinou o que funcionava (anotar conversando) e o que não funcionava (depender do Notion como banco e do Telegram como única tela). Daí nasceu o **[Fin](https://github.com/ycborg/fin)**:
+- um app próprio, instalável no celular;
+- banco Postgres;
+- o assistente dentro do app, que só grava depois que você confirma.
 
-### 🔒 Segurança e Propriedade Intelectual
-Este repositório é uma vitrine técnica. O código-fonte (JSON) e as chaves de API estão protegidos em um repositório privado para garantir a segurança dos dados dos usuários e a integridade da propriedade intelectual.
+Esse sim está em uso e com o código aberto.
 
----
-<p align="center">Desenvolvido como uma solução robusta de automação e IA.</p>
+Para a história completa do começo, veja o [post no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7402442212665524225/) da época.
