@@ -44,10 +44,20 @@ O código dos fluxos nunca foi publicado e não será.
 
 ## O que veio depois
 
-O bot me ensinou o que funcionava (anotar conversando) e o que não funcionava (depender do Notion como banco e do Telegram como única tela). Daí nasceu o **Fin**:
-- um app próprio, instalável no celular;
-- banco Postgres;
-- o assistente dentro do app, que só grava depois que você confirma.
+O bot me ensinou o que funcionava (anotar conversando) e o que não funcionava (depender do Notion como banco e do Telegram como única tela). Daí nasceu o **Fin**, um app próprio, instalável no celular e com banco Postgres.
+
+A ideia de anotar conversando continua lá, mas ele foi bem além do bot:
+
+- **Assistente dentro do app**, por texto ou áudio: registra gastos, responde perguntas sobre os dados e só grava depois que você confirma.
+- **Bancos conectados via Open Finance**: os lançamentos chegam numa fila de revisão e só entram depois de aprovados.
+- **Servidor MCP**: uma IA como o Claude consulta as minhas contas e responde perguntas sobre elas, com acesso só de leitura e uma chave que posso revogar quando quiser.
+- **Dinheiro guardado**: caixinhas e reservas de cada banco, com o rendimento do mês.
+- **Contas do mês**: o que já foi pago, o que vence, o que atrasou e a previsão do saldo no fim do mês.
+- **Compras parceladas**, com cada parcela no seu mês.
+- **Gastos por categoria**, comparados com a média dos últimos 12 meses.
+- **Notificações no celular**, como conta que vence amanhã e o resumo do mês.
+- **Calendário, busca, filtros e exportação** em CSV e PDF.
+- **Mais de um usuário**, cada um com o próprio login e vendo só os próprios dados.
 
 Esse sim está em uso, mas o código é fechado.
 
