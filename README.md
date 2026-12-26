@@ -1,7 +1,7 @@
 # oAssistenteFinanceiroBot 🤖💰
 
 > **Projeto encerrado.** O bot está desativado, não está à venda e não recebe atualizações. Este repositório fica como registro histórico.
-> A ideia continuou e virou o **[Fin](https://github.com/ycborg/fin)**, um app de finanças com assistente de IA que eu uso hoje, com código aberto.
+> A ideia continuou e virou o **Fin**, um app de finanças pessoais com assistente de IA que eu uso hoje.
 
 <p align="center">
   <img width="1308" src="https://github.com/user-attachments/assets/629ef198-51d5-47eb-9192-f28deb84b076" alt="Banner do fluxo no n8n">
@@ -44,11 +44,11 @@ O código dos fluxos nunca foi publicado e não será.
 
 ## O que veio depois
 
-O bot me ensinou o que funcionava (anotar conversando) e o que não funcionava (depender do Notion como banco e do Telegram como única tela). Daí nasceu o **[Fin](https://github.com/ycborg/fin)**:
+O bot me ensinou o que funcionava (anotar conversando) e o que não funcionava (depender do Notion como banco e do Telegram como única tela). Daí nasceu o **Fin**:
 - um app próprio, instalável no celular;
 - banco Postgres;
 - o assistente dentro do app, que só grava depois que você confirma.
 
-Esse sim está em uso e com o código aberto.
+Esse sim está em uso, mas o código é fechado.
 
 Para a história completa do começo, veja o [post no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7402442212665524225/) da época.
